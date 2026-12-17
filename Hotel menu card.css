@@ -1,0 +1,110 @@
+.puraa{
+    background-color: #c7a88d;
+}
+.main{
+    width: 70%;
+    margin: 30px auto;
+    background-color: #fff5e9;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 25px;
+}
+.navthings{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 10px;
+}
+.order{
+    background-color: rgb(230, 154, 14);
+    border-radius: 20px;
+}
+.About-Restaurant{
+    display: flex;
+}
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 60px;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+.a{
+    background-color: #ffe4c4;
+    color:  #d48a39;
+}
+.social a{
+    color: #f9860a;
+    background-color: #edd2ba;
+    margin-right: 5px;
+}
+.about{
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.menu-row{
+    display: flex;
+    
+    
+}
+.b{
+    background-color: #d48a39;
+    border-radius: 10px;
+}
+.rr{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.dish-names{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.menu-row {
+    display: flex;
+    gap: 20px;
+}
+.main-dishes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.pages{
+    display: flex;
+    justify-content: center;
+}
+.about-it{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(238, 170, 102);
+}
+.text-part{
+    display: flex;
+    flex-direction: column;
+    padding-right: 50px;
+}
+.e{
+   background-color: #d48a39; 
+   color: aliceblue;
+}
+.f{
+    color: #d48a39;
+    border: 2px solid orange;
+}
+.ending-part{
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.z{
+    display: flex;
+    justify-content: center;
+
+}
